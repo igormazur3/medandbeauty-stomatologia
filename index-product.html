@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Scrubs Flex do gabinetu stomatologicznego | MED&amp;BEAUTY</title>
+<meta name="description" content="Scrubs Flex MED&amp;BEAUTY do pracy w gabinecie stomatologicznym. Szyte ręcznie w Polsce, haft z logo gabinetu, 100 dni na zwrot, darmowa dostawa od 600 zł.">
+<link rel="preload" href="brand/fonts/RationalText-Book.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="brand/fonts/RationalDisplay-Book.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="brand/assets/products/scrubs-flex-sliwka-w-czekoladzie.png">
+<link rel="icon" href="brand/assets/logo/favicon-270.png">
+<!-- WYBÓR MODELU: Scrubs Flex (jedyny w materiałach scrubs ze stójką: bardziej formalny przy konsultacji, a nadal strój zabiegowy; pasuje lekarzowi i higienistce) -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Product",
+  "name":"Scrubs Flex",
+  "description":"Scrubs MED&BEAUTY szyty ręcznie w Polsce, do pracy w gabinecie stomatologicznym. [DO UZUPEŁNIENIA: opis z karty produktu]",
+  "image":["[DO UZUPEŁNIENIA: absolutny URL zdjęcia produktu]"],
+  "sku":"[DO UZUPEŁNIENIA]",
+  "color":"Śliwka w czekoladzie",
+  "material":"[DO UZUPEŁNIENIA: skład z karty produktu]",
+  "brand":{"@type":"Brand","name":"MED&BEAUTY"},
+  "offers":{
+    "@type":"Offer",
+    "url":"[DO UZUPEŁNIENIA: URL karty produktu]",
+    "priceCurrency":"PLN",
+    "price":"[DO UZUPEŁNIENIA]",
+    "availability":"https://schema.org/InStock",
+    "itemCondition":"https://schema.org/NewCondition",
+    "hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"PL","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":100},
+    "shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"PL"},"freeShippingThreshold":{"@type":"MonetaryAmount","value":600,"currency":"PLN"}}
+  }
+}
+</script>
+<style>
+/* ===== MED&BEAUTY: wspólne tokeny (źródło: brand/key-visual.json, brand/tokens) ===== */
+@font-face{font-family:"Rational Text";font-weight:300;font-display:swap;src:url("brand/fonts/RationalText-Light.woff2") format("woff2")}
+@font-face{font-family:"Rational Text";font-weight:400;font-display:swap;src:url("brand/fonts/RationalText-Book.woff2") format("woff2")}
+@font-face{font-family:"Rational Text";font-weight:500;font-display:swap;src:url("brand/fonts/RationalText-Medium.woff2") format("woff2")}
+@font-face{font-family:"Rational Display";font-weight:400;font-display:swap;src:url("brand/fonts/RationalDisplay-Book.woff2") format("woff2")}
+@font-face{font-family:"Rational Display";font-weight:500;font-display:swap;src:url("brand/fonts/RationalDisplay-Medium.woff2") format("woff2")}
+
+:root{
+  /* paleta marki */
+  --mb-charcoal:#3A3533;--mb-charcoal-light:#5A534F;--mb-charcoal-dark:#262221;
+  --mb-cta:#FC634F;--mb-cta-light:#FD8976;--mb-cta-dark:#D64F3C;
+  --mb-peach:#F8D8D1;--mb-peach-light:#FFEFEC;--mb-peach-dark:#EACEC8;
+  --mb-sand:#FBF3E7;--mb-haze:#F2F5F8;--mb-white:#FFFFFF;
+  /* role (wymagane przez brief) */
+  --brand:var(--mb-charcoal);
+  --accent:var(--mb-cta);           /* tylko CTA i najważniejsze akcenty */
+  --accent-ink:var(--mb-charcoal-dark); /* tekst na koralu: 5.28:1, AA */
+  --ink:var(--mb-charcoal);
+  --ink-soft:var(--mb-charcoal-light); /* min. 5.65:1 na każdym tle marki */
+  --bg:var(--mb-white);
+  --line:rgba(58,53,51,.18);
+  /* typografia: Rational, skala 1.25, baza 16 px */
+  --font-text:"Rational Text",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --font-display:"Rational Display","Rational Text",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --fs-xs:.8125rem;--fs-sm:.875rem;--fs-base:1rem;--fs-md:1.25rem;--fs-lg:1.5625rem;--fs-xl:1.953rem;--fs-2xl:2.441rem;
+  --track-beauty:.3em;
+  /* siatka 8 px */
+  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:40px;--s6:48px;--s8:64px;--s10:80px;--s12:96px;
+  --radius:12px;--radius-sm:8px;--pill:999px;
+  --shadow:0 1px 2px rgba(58,53,51,.05),0 8px 24px rgba(58,53,51,.06);
+  --wrap:1120px;--measure:68ch;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;font-family:var(--font-text);font-weight:400;font-size:var(--fs-base);line-height:1.55;color:var(--ink);background:var(--bg)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;line-height:1.15;margin:0 0 var(--s2);letter-spacing:-.005em}
+h1{font-size:var(--fs-xl)}h2{font-size:var(--fs-lg)}h3{font-size:var(--fs-md);line-height:1.25}
+@media(min-width:768px){h1{font-size:var(--fs-2xl)}h2{font-size:var(--fs-xl)}}
+p{margin:0 0 var(--s2);max-width:var(--measure)}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--s3)}
+.section{padding:var(--s8) 0}
+@media(min-width:768px){.section{padding:var(--s12) 0}}
+.bg-sand{background:var(--mb-sand)}.bg-peach{background:var(--mb-peach)}.bg-haze{background:var(--mb-haze)}
+.muted{color:var(--ink-soft)}
+.small{font-size:var(--fs-sm)}
+/* styl BEAUTY: rozstrzelone wersaliki */
+.eyebrow{font-family:var(--font-text);font-weight:400;font-size:var(--fs-xs);text-transform:uppercase;letter-spacing:var(--track-beauty);color:var(--ink-soft);margin:0 0 var(--s2)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+.skip{position:absolute;left:-999px;top:8px;background:var(--mb-white);padding:var(--s1) var(--s2);z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--mb-charcoal);outline-offset:3px;border-radius:4px}
+
+/* nagłówek */
+.site-header{border-bottom:1px solid var(--line);background:var(--mb-white)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:56px;gap:var(--s2)}
+.site-header img{width:140px;height:auto}
+.site-header a.hlink{font-size:var(--fs-sm);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 var(--s1)}
+
+/* przyciski: pigułka + strzałka w kółku (ramki z brandbooku, s. 32) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 var(--s1) 0 var(--s3);border-radius:var(--pill);border:1px solid transparent;background:var(--accent);color:var(--accent-ink);font:500 1.0625rem/1 var(--font-text);text-decoration:none;cursor:pointer;transition:background-color .15s ease,transform .15s ease}
+.btn:hover{background:var(--mb-cta-light)}
+.btn:active{transform:translateY(1px)}
+.btn .arr{width:36px;height:36px;border-radius:50%;border:1px solid currentColor;display:inline-grid;place-items:center;flex:none}
+.btn .arr svg{width:16px;height:16px}
+.btn--block{width:100%}
+.btn--ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--ghost:hover{background:var(--mb-sand)}
+.btn--plain{padding:0 var(--s3)}
+.link{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px;font-weight:500}
+
+/* paski zaufania */
+.trust{list-style:none;margin:var(--s2) 0 0;padding:0;display:grid;gap:var(--s1)}
+.trust li{display:flex;align-items:center;gap:12px;font-size:var(--fs-sm);color:var(--ink)}
+.trust svg{width:20px;height:20px;flex:none;stroke:var(--ink);fill:none;stroke-width:1.2}
+.trust--row{grid-template-columns:1fr}
+@media(min-width:768px){.trust--row{grid-template-columns:repeat(3,auto);justify-content:start;gap:var(--s4)}}
+
+/* karta */
+.card{background:var(--mb-white);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.pcard{display:flex;flex-direction:column;background:var(--mb-white);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.pcard__img{background:var(--mb-sand);aspect-ratio:2/3;overflow:hidden}
+.pcard__img img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pcard__body{padding:var(--s2);display:flex;flex-direction:column;gap:6px;flex:1}
+.pcard__tag{font-size:var(--fs-xs);text-transform:uppercase;letter-spacing:.18em;color:var(--ink-soft)}
+.pcard__name{font-family:var(--font-display);font-size:var(--fs-md);line-height:1.2;margin:0}
+.pcard__meta{font-size:var(--fs-sm);color:var(--ink-soft);margin:0}
+.pcard__price{font-weight:500;margin:0}
+.pcard .btn{margin-top:auto}
+
+/* placeholder zdjęcia */
+.ph{position:relative;display:grid;place-items:center;text-align:center;background:var(--mb-haze);border:1px dashed rgba(58,53,51,.35);border-radius:var(--radius);padding:var(--s3);color:var(--ink-soft);font-size:var(--fs-sm);line-height:1.45}
+.ph strong{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+.ph--sand{background:var(--mb-sand)}
+
+/* tabela MED */
+.medtable{width:100%;border-collapse:collapse;font-size:var(--fs-sm)}
+.medtable th,.medtable td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--line)}
+.medtable thead th{font-weight:500;border-bottom:1px solid var(--ink)}
+.medtable td:first-child,.medtable th:first-child{padding-left:0}
+
+/* FAQ */
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:var(--s2);font-weight:500;padding:var(--s2) 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:28px;height:28px;flex:none;border:1px solid var(--ink);border-radius:50%;background:linear-gradient(var(--ink),var(--ink)) center/10px 1px no-repeat,linear-gradient(var(--ink),var(--ink)) center/1px 10px no-repeat}
+.faq details[open] summary::after{background:linear-gradient(var(--ink),var(--ink)) center/10px 1px no-repeat}
+.faq details>div{padding:0 0 var(--s3)}
+
+/* opinie (placeholder) */
+.reviews{display:grid;gap:var(--s2)}
+@media(min-width:768px){.reviews{grid-template-columns:repeat(3,1fr)}}
+.review{padding:var(--s3);border-radius:var(--radius);background:var(--mb-white);border:1px dashed rgba(58,53,51,.35)}
+.review p{font-size:var(--fs-sm)}
+
+/* sticky pasek zakupu na mobile */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:12px var(--s2) calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;transform:translateY(110%);transition:transform .2s ease}
+.sticky.is-on{transform:none}
+.sticky .btn{flex:1}
+@media(min-width:1024px){.sticky{display:none}}
+
+/* motyw: koło + kwadrat, cienkie linie */
+.motif{position:absolute;pointer-events:none;stroke:var(--mb-white);fill:none;stroke-width:1}
+
+.site-footer{padding:var(--s6) 0 calc(var(--s10) + 24px);font-size:var(--fs-sm);color:var(--ink-soft);border-top:1px solid var(--line)}
+.site-footer p{max-width:none}
+
+.textbtn{background:none;border:0;padding:0 4px;min-height:44px;font:inherit;font-size:var(--fs-sm);text-decoration:underline;text-underline-offset:4px;cursor:pointer;color:var(--ink)}
+
+/* ===== WARSTWA NOTATEK UX: do prezentacji. Przed wdrożeniem usuń .ux-note, #ux-toggle i skrypt "ux" ===== */
+.ux-note{display:none;margin:var(--s2) 0;padding:12px 16px;background:var(--mb-peach-light);border:1px solid var(--mb-peach-dark);border-left:3px solid var(--mb-charcoal);border-radius:var(--radius-sm);font-size:var(--fs-sm);line-height:1.5;color:var(--mb-charcoal);max-width:var(--measure);text-align:left;font-family:var(--font-text);font-weight:400;letter-spacing:0;text-transform:none}
+.ux-note b{display:block;font-size:var(--fs-xs);text-transform:uppercase;letter-spacing:.18em;font-weight:500;margin-bottom:4px}
+.ux-note p{margin:0;font-size:inherit!important;line-height:inherit!important;max-width:none}
+.ux-note p+p{margin-top:6px}
+body.ux-on .ux-note{display:block}
+#ux-toggle{position:fixed;left:8px;bottom:calc(96px + env(safe-area-inset-bottom));z-index:70;width:48px;height:48px;border-radius:50%;border:1px solid var(--mb-charcoal);background:var(--mb-white);color:var(--mb-charcoal);font:500 .75rem/1 var(--font-text);letter-spacing:.08em;box-shadow:var(--shadow);cursor:pointer;display:grid;place-items:center}
+#ux-toggle[aria-pressed="true"]{background:var(--mb-charcoal);color:var(--mb-white)}
+
+/* ===== karta produktu ===== */
+.pdp{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s3);padding-top:var(--s2)}
+@media(min-width:1024px){.pdp{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--s8);padding-top:var(--s5);align-items:start}}
+.crumbs{font-size:var(--fs-sm);color:var(--ink-soft);padding:var(--s1) 0}
+.crumbs a{text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+/* galeria: swipe na mobile (scroll-snap, bez biblioteki) */
+.gallery{position:relative;margin:0 calc(var(--s3) * -1)}
+@media(min-width:1024px){.gallery{margin:0}}
+.gallery__track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.gallery__track::-webkit-scrollbar{display:none}
+.gallery__track{gap:8px;padding:0 var(--s3);scroll-padding:0 var(--s3)}
+.gallery__slide{flex:0 0 88%;scroll-snap-align:start;aspect-ratio:1/1;background:var(--mb-sand);display:grid;place-items:center;overflow:hidden;border-radius:var(--radius)}
+@media(min-width:1024px){.gallery__track{padding:0;gap:0}.gallery__slide{flex-basis:100%;aspect-ratio:4/5}}
+.buy{position:relative}
+@media(min-width:1024px){.buy{position:sticky;top:var(--s3)}}
+.meta-line{font-size:var(--fs-sm);color:var(--ink-soft);margin:0 0 var(--s1)}
+.addon strong{display:block;font-weight:500}
+.addon small{display:block;color:var(--ink-soft);font-size:var(--fs-xs);margin-top:2px}
+.gallery__slide img{width:100%;height:100%;object-fit:cover;object-position:top}
+.gallery__slide .ph{width:100%;height:100%;border-radius:var(--radius)}
+.gallery__dots{display:flex;justify-content:center;gap:4px;padding:var(--s1) 0}
+.gallery__dots button{width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.gallery__dots button::before{content:"";width:8px;height:8px;border-radius:50%;border:1px solid var(--ink);transition:background-color .15s}
+.gallery__dots button[aria-current="true"]::before{background:var(--ink)}
+.buy h1{margin-bottom:var(--s1)}
+.buy .badge{display:inline-block;border:1px solid var(--ink);border-radius:var(--pill);padding:4px 12px;font-size:var(--fs-xs);text-transform:uppercase;letter-spacing:.18em;margin-bottom:var(--s2)}
+.price{font-family:var(--font-display);font-size:var(--fs-lg);margin:0 0 var(--s1)}
+.opt{border:0;padding:0;margin:var(--s3) 0 0}
+.opt legend{font-weight:500;padding:0;margin-bottom:var(--s1);display:flex;justify-content:space-between;width:100%;align-items:center}
+.opt legend span{font-weight:400;color:var(--ink-soft)}
+.swatches{display:flex;flex-wrap:wrap;gap:4px}
+.swatch{position:relative}
+.swatch input,.sizes input{position:absolute;opacity:0;width:1px;height:1px}
+.swatch label{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;cursor:pointer;border:1px solid transparent;transition:border-color .15s}
+.swatch label i{width:36px;height:36px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(58,53,51,.2);display:block}
+.swatch input:checked+label{border-color:var(--ink)}
+.swatch input:focus-visible+label{outline:2px solid var(--ink);outline-offset:2px}
+.sizes{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--s1)}
+.sizes label{display:grid;place-items:center;min-height:48px;border:1px solid var(--line);border-radius:var(--radius-sm);cursor:pointer;font-size:var(--fs-sm);transition:border-color .15s,background-color .15s}
+.sizes label:hover{border-color:var(--ink)}
+.sizes input:checked+label{background:var(--mb-charcoal);border-color:var(--mb-charcoal);color:var(--mb-white)}
+.sizes input:focus-visible+label{outline:2px solid var(--ink);outline-offset:2px}
+.sizes.is-error label{border-color:var(--mb-cta-dark)}
+.size-msg{font-size:var(--fs-sm);color:var(--mb-charcoal-dark);background:var(--mb-peach-light);border-radius:var(--radius-sm);padding:var(--s1) 12px;margin:var(--s1) 0 0;display:none}
+.size-msg.is-on{display:block}
+.addon{display:flex;gap:12px;align-items:flex-start;margin-top:var(--s3);padding:var(--s2);border:1px solid var(--line);border-radius:var(--radius-sm);font-size:var(--fs-sm);cursor:pointer}
+.addon input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--mb-charcoal);flex:none}
+.buy .btn--block{margin-top:var(--s3)}
+.delivery{font-size:var(--fs-sm);color:var(--ink-soft);margin-top:var(--s2)}
+.benefits{display:grid;gap:var(--s2)}
+@media(min-width:768px){.benefits{grid-template-columns:repeat(2,1fr)}}
+.benefit{padding:var(--s3);background:var(--mb-white);border-radius:var(--radius);box-shadow:var(--shadow)}
+.benefit h3{font-size:1.125rem;margin-bottom:var(--s1)}
+.benefit p{margin:0}
+.details{display:grid;gap:var(--s2);grid-template-columns:1fr 1fr}
+@media(min-width:768px){.details{grid-template-columns:repeat(4,1fr)}}
+.details .ph{aspect-ratio:1}
+.wear{display:grid;gap:var(--s4)}
+@media(min-width:768px){.wear{grid-template-columns:1fr 1fr;align-items:center}}
+.wear img{border-radius:var(--radius);aspect-ratio:1052/1200;object-fit:cover;width:100%}
+.steps{list-style:none;counter-reset:s;padding:0;margin:var(--s3) 0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:var(--s2);padding:var(--s2) 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);width:40px;height:40px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:var(--fs-sm)}
+.group{display:grid;gap:var(--s4)}
+@media(min-width:768px){.group{grid-template-columns:1fr 1fr;align-items:center}}
+.group img{border-radius:var(--radius);aspect-ratio:3/2;object-fit:cover;width:100%}
+.cross{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s2)}
+@media(min-width:768px){.cross{grid-template-columns:repeat(4,1fr)}}
+.cross .ph{aspect-ratio:2/3}
+dialog{border:0;border-radius:var(--radius);padding:0;max-width:560px;width:calc(100% - 32px);color:var(--ink);box-shadow:0 24px 64px rgba(38,34,33,.25)}
+dialog::backdrop{background:rgba(38,34,33,.45)}
+.dlg{padding:var(--s3)}
+.dlg__head{display:flex;justify-content:space-between;align-items:center;gap:var(--s2);margin-bottom:var(--s2)}
+.dlg__head h2{margin:0;font-size:var(--fs-md)}
+.close{width:44px;height:44px;border-radius:50%;border:1px solid var(--ink);background:none;cursor:pointer;font-size:20px;line-height:1;color:var(--ink)}
+.tip{background:var(--mb-sand);border-radius:var(--radius-sm);padding:var(--s2);font-size:var(--fs-sm);margin-top:var(--s2)}
+.sticky .sinfo{font-size:var(--fs-sm);line-height:1.3;max-width:42%}
+.sticky .sinfo b{display:block;font-weight:500}
+</style>
+</head>
+<body>
+<a class="skip" href="#produkt">Przejdź do produktu</a>
+<header class="site-header" id="naglowek">
+  <div class="wrap">
+    <a href="index-kolekcja.html" aria-label="MED&amp;BEAUTY, wróć do kolekcji"><img src="brand/assets/logo/logo-medandbeauty-charcoal.svg" width="155" height="17" alt="MED&amp;BEAUTY"></a>
+    <a class="hlink" href="index-kolekcja.html#zespol" data-event="group_purchase_click" data-location="pdp_header">Zamówienie dla zespołu</a>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Ścieżka"><a href="index-kolekcja.html">Stomatologia</a> / <span>Scrubs Flex</span></nav>
+
+  <section class="pdp" id="produkt" aria-labelledby="p-name">
+    <div class="gallery" id="galeria" aria-roledescription="galeria" aria-label="Zdjęcia produktu">
+      <div class="gallery__track" id="track" tabindex="0">
+        <div class="gallery__slide" role="group" aria-label="1 z 4"><img id="main-img" src="brand/assets/products/scrubs-flex-sliwka-w-czekoladzie.png" width="1000" height="1500" alt="Scrubs Flex w kolorze Śliwka w czekoladzie, przód, ze stójką" fetchpriority="high"></div>
+        <div class="gallery__slide" role="group" aria-label="2 z 4"><div class="ph ph--sand"><span><strong>Zdjęcie: tył</strong>[DO UZUPEŁNIENIA] packshot 4:5, ta sama modelka, tło jak na zdjęciu 1</span></div></div>
+        <div class="gallery__slide" role="group" aria-label="3 z 4"><div class="ph ph--sand"><span><strong>Zdjęcie: detal stójki i kieszeni</strong>[DO UZUPEŁNIENIA] makro 4:5, światło boczne, widoczny szew</span></div></div>
+        <div class="gallery__slide" role="group" aria-label="4 z 4"><div class="ph ph--sand"><span><strong>Zdjęcie: przy fotelu</strong>[DO UZUPEŁNIENIA] 4:5, lekarka pochylona nad pacjentem, gabinet w jasnym drewnie</span></div></div>
+      </div>
+      <div class="gallery__dots" id="dots" aria-label="Wybierz zdjęcie"></div>
+    </div>
+
+    <div class="buy">
+      <p class="meta-line">Kolekcja [DO UZUPEŁNIENIA: Basic / Premium] · [DO UZUPEŁNIENIA: ocena i liczba opinii]</p>
+      <h1 id="p-name">Scrubs Flex</h1>
+      <p class="price">[DO UZUPEŁNIENIA: cena] zł</p>
+      <p class="muted">Scrubs ze stójką. Do zabiegów i do rozmowy z pacjentem, bez przebierania się w fartuch.</p>
+      <aside class="ux-note"><b>Nazwa i cena na pierwszym ekranie</b><p>Galeria na mobile jest kwadratowa, a nie 4:5, więc nazwa i cena mieszczą się na pierwszym ekranie razem ze zdjęciem. Ruch z Google porównuje oferty, a cena to pierwsza rzecz, której szuka. Następne zdjęcie wystaje z prawej: to sygnał, że galerię można przesunąć.</p><p>Etykieta kolekcji i ocena trafiły do jednej szarej linijki nad nazwą. Nie zajmują osobnego miejsca, a ocena pojawi się dopiero po potwierdzeniu źródła.</p></aside>
+
+      <form id="buy-form" action="[DO UZUPEŁNIENIA: endpoint koszyka]" method="post" novalidate>
+        <fieldset class="opt">
+          <legend>Kolor <span id="color-name">Śliwka w czekoladzie</span></legend>
+          <!-- [DO UZUPEŁNIENIA] dostępne kolory modelu i hex próbek z karty produktu; hex poniżej to tymczasowe przybliżenia -->
+          <div class="swatches">
+            <div class="swatch"><input type="radio" name="color" id="c1" value="Śliwka w czekoladzie" checked><label for="c1" title="Śliwka w czekoladzie"><i style="background:#4A2A2C"></i><span class="sr-only">Śliwka w czekoladzie</span></label></div>
+            <div class="swatch"><input type="radio" name="color" id="c2" value="Granat"><label for="c2" title="Granat"><i style="background:#26304A"></i><span class="sr-only">Granat</span></label></div>
+            <div class="swatch"><input type="radio" name="color" id="c3" value="Mocca"><label for="c3" title="Mocca"><i style="background:#6B5246"></i><span class="sr-only">Mocca</span></label></div>
+            <div class="swatch"><input type="radio" name="color" id="c4" value="Butelkowa zieleń"><label for="c4" title="Butelkowa zieleń"><i style="background:#1F4A3D"></i><span class="sr-only">Butelkowa zieleń</span></label></div>
+            <div class="swatch"><input type="radio" name="color" id="c5" value="Jasny beż"><label for="c5" title="Jasny beż"><i style="background:#E6D7C3"></i><span class="sr-only">Jasny beż</span></label></div>
+            <div class="swatch"><input type="radio" name="color" id="c6" value="Czarny"><label for="c6" title="Czarny"><i style="background:#1E1C1B"></i><span class="sr-only">Czarny</span></label></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="opt">
+          <legend>Rozmiar <button type="button" class="textbtn" data-open="size-guide" data-event="size_guide_open" data-location="pdp_size_picker">Tabela rozmiarów</button></legend>
+          <!-- [DO UZUPEŁNIENIA] zakres rozmiarów modelu -->
+          <div class="sizes" id="sizes">
+            <input type="radio" name="size" id="s-xs" value="XS"><label for="s-xs">XS</label>
+            <input type="radio" name="size" id="s-s" value="S"><label for="s-s">S</label>
+            <input type="radio" name="size" id="s-m" value="M"><label for="s-m">M</label>
+            <input type="radio" name="size" id="s-l" value="L"><label for="s-l">L</label>
+            <input type="radio" name="size" id="s-xl" value="XL"><label for="s-xl">XL</label>
+            <input type="radio" name="size" id="s-xxl" value="XXL"><label for="s-xxl">XXL</label>
+          </div>
+          <p class="size-msg" id="size-msg" role="alert">Wybierz rozmiar, żeby dodać do koszyka.</p>
+        </fieldset>
+
+        <label class="addon"><input type="checkbox" name="embroidery" value="1" data-event="embroidery_toggle" data-location="pdp_buybox"><span><strong>Dodaj haft z imieniem lub logo gabinetu</strong><small>+[DO UZUPEŁNIENIA: cena] zł · realizacja dłuższa o ok. 10 dni roboczych</small></span></label>
+
+        <button type="submit" class="btn btn--block" id="atc" data-event="add_to_cart" data-location="pdp_buybox">Dodaj do koszyka<span class="arr"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button>
+      </form>
+      <p class="delivery">Wysyłka: [DO UZUPEŁNIENIA: 1-2 dni robocze dla Basic albo ok. 7 dni roboczych dla Premium]</p>
+      <ul class="trust" aria-label="Dlaczego warto">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="12" height="9" rx="1"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>Darmowa dostawa od 600 zł</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4 3.5V8h4.5"/></svg>100 dni na zwrot nieużywanych produktów</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="12" height="12" rx="2.5"/><circle cx="14.5" cy="14.5" r="7"/></svg>Szyte ręcznie w Polsce</li>
+</ul>
+      <aside class="ux-note"><b>Kolejność w boksie zakupowym</b><p>Kolor, rozmiar, haft, przycisk, termin wysyłki, paski zaufania. Rozmiar nie jest zaznaczony z góry: domyślne M dawałoby więcej zwrotów. Kliknięcie bez rozmiaru nie przeładowuje strony, tylko podświetla siatkę rozmiarów i pokazuje komunikat.</p><p>Haft to opcja przy koszyku, nie osobna strona. Gabinety często chcą logo, a informacja o dodatkowych 10 dniach od razu ustawia oczekiwania. Termin wysyłki stoi tuż pod przyciskiem, bo to pytanie, które pada zaraz po „ile kosztuje”. Na desktopie boks jest przyklejony i przewija się razem ze zdjęciami.</p><p>Kiedy główny przycisk zniknie z ekranu, od dołu wjeżdża pasek z wybranym rozmiarem i przyciskiem „Do koszyka”.</p></aside>
+    </div>
+  </section>
+</div>
+
+<section class="section bg-sand" id="korzysci" aria-labelledby="kor-h">
+  <div class="wrap">
+    <p class="eyebrow">W gabinecie</p>
+    <h2 id="kor-h">Co zyskujesz przy fotelu</h2>
+    <aside class="ux-note"><b>Korzyści, nie specyfikacja</b><p>Ta sekcja opisuje, co z cechy wynika w pracy. Twarde dane (skład, pranie) są niżej w tabeli, dla tych, którzy chcą je sprawdzić. Jedna karta czeka na potwierdzone informacje o tkaninie, żeby nic nie obiecywać na wyrost.</p></aside>
+    <div class="benefits">
+      <div class="benefit"><h3>Porządny wygląd przy konsultacji</h3><p>Stójka sprawia, że scrubs wygląda bardziej formalnie. Do rozmowy z pacjentem nie musisz się przebierać.</p></div>
+      <div class="benefit"><h3>Swoboda przy pracy w pochyleniu</h3><p>[DO UZUPEŁNIENIA: jak krój i tkanina zachowują się przy pracy z rękami w górze i do przodu, z karty produktu lub testów]</p></div>
+      <div class="benefit"><h3>Logo gabinetu na piersi</h3><p>Z haftem pacjent wie, z kim rozmawia, a cały zespół wygląda spójnie.</p></div>
+      <div class="benefit"><h3>Kolor do Twojego wnętrza</h3><p>Dobierz kolor do wnętrza gabinetu albo do reszty zespołu. [DO UZUPEŁNIENIA: ile kolorów ma ten model]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="detale" aria-labelledby="det-h">
+  <div class="wrap">
+    <p class="eyebrow">Z bliska</p>
+    <h2 id="det-h">Detale, które widać dopiero w pracy</h2>
+    <p class="muted">Szyjemy ręcznie w rodzinnej szwalni w Wielkopolsce i sami pilnujemy każdego etapu produkcji.</p>
+    <aside class="ux-note"><b>Detale odpowiadają na „czy to dobrze uszyte”</b><p>Cztery zbliżenia w kwadratach 1:1, dwa w rzędzie na mobile. Pod nimi krótka tabela w stylu MED z brandbooku: tylko skład, pranie, kieszenie i produkcja.</p></aside>
+    <div class="details">
+      <div class="ph"><span><strong>Stójka</strong>[DO UZUPEŁNIENIA] makro 1:1</span></div>
+      <div class="ph"><span><strong>Kieszenie</strong>[DO UZUPEŁNIENIA] 1:1, z telefonem lub długopisem w środku</span></div>
+      <div class="ph"><span><strong>Szwy</strong>[DO UZUPEŁNIENIA] 1:1, szew boczny</span></div>
+      <div class="ph"><span><strong>Metka M&amp;B</strong>[DO UZUPEŁNIENIA] 1:1, metka na piersi</span></div>
+    </div>
+    <table class="medtable" style="margin-top:var(--s4)">
+      <tbody>
+        <tr><th scope="row">Skład</th><td>[DO UZUPEŁNIENIA: z karty produktu]</td></tr>
+        <tr><th scope="row">Pranie</th><td>[DO UZUPEŁNIENIA: temperatura, suszenie, prasowanie]</td></tr>
+        <tr><th scope="row">Kieszenie</th><td>[DO UZUPEŁNIENIA: liczba i położenie]</td></tr>
+        <tr><th scope="row">Produkcja</th><td>Szyte ręcznie w Polsce</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section bg-haze" id="opinie" aria-labelledby="op-h">
+  <div class="wrap">
+    <h2 id="op-h">Opinie</h2>
+    <aside class="ux-note"><b>Opinie z imieniem i rolą</b><p>Na karcie produktu opinie są po detalach, bo wtedy klient sprawdza, czy inni potwierdzają to, co właśnie zobaczył. Wstawiamy tylko prawdziwe opinie, za zgodą.</p></aside>
+    <div class="reviews">
+      <div class="review"><p>[DO UZUPEŁNIENIA: prawdziwa opinia o tym modelu, za zgodą]</p><p class="small muted">[Imię, rola, np. lekarz dentysta]</p></div>
+      <div class="review"><p>[DO UZUPEŁNIENIA: opinia o rozmiarze i kroju]</p><p class="small muted">[Imię, rola]</p></div>
+      <div class="review"><p>[DO UZUPEŁNIENIA: opinia o praniu]</p><p class="small muted">[Imię, rola]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="w-gabinecie" aria-labelledby="wg-h">
+  <div class="wrap wear">
+    <img src="brand/assets/hero/lifestyle-03-scrubs.jpg" width="1052" height="1200" loading="lazy" decoding="async" alt="Scrubs MED&amp;BEAUTY noszony z longsleeve pod spodem">
+    <div>
+      <p class="eyebrow">Jak nosi się w gabinecie</p>
+      <h2 id="wg-h">Jeden scrubs, trzy ustawienia na cały dzień</h2>
+      <p><strong>Rano:</strong> z longsleeve pod spodem, kiedy w gabinecie jeszcze chłodno.</p>
+      <p><strong>Przy zabiegach:</strong> sam scrubs z krótkim rękawem.</p>
+      <p><strong>Między pacjentami:</strong> kamizelka Cozy Vest na przejście do recepcji.</p>
+      <p class="small muted">[DO UZUPEŁNIENIA: zdjęcie w gabinecie stomatologicznym w miejsce zdjęcia studyjnego]</p>
+      <aside class="ux-note"><b>Jak nosi się w gabinecie</b><p>Pokazuje produkt w ciągu dnia, a nie na wieszaku. Przy okazji wprowadza longsleeve i kamizelkę, które wracają niżej w sekcji „Dopełnij zestaw”.</p></aside>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-peach" id="zespol" aria-labelledby="ze-h">
+  <div class="wrap group">
+    <img src="brand/assets/hero/home-premium.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Trzy osoby z zespołu w uniformach MED&amp;BEAUTY w kolorach błękitnym, różowym i szarym">
+    <div>
+      <p class="eyebrow">MED&amp;BEAUTY CREW</p>
+      <h2 id="ze-h">Ubierz cały gabinet w jednym zamówieniu</h2>
+      <ol class="steps">
+        <li><span>Opiekun pomaga dobrać modele i kolory do ról w zespole.</span></li>
+        <li><span>Możesz zamówić komplet testowy do przymiarek, są też rozmiary niestandardowe.</span></li>
+        <li><span>Haft z logo gabinetu i imionami, jedna dostawa.</span></li>
+      </ol>
+      <p class="small">15% stałego rabatu na start, pierwsze zamówienie od 20 sztuk (10 kompletów). [DO UZUPEŁNIENIA: potwierdzić warunki rabatu grupowego]</p>
+      <a class="btn btn--ghost" href="index-kolekcja.html#zespol" data-event="group_purchase_click" data-location="pdp_group_section">Zapytaj o wycenę dla zespołu<span class="arr"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+      <aside class="ux-note"><b>Zakup grupowy na karcie produktu</b><p>Na kartę produktu trafiają też właściciele gabinetów, którzy oglądają model dla zespołu. Dostają tu krótką ścieżkę do wyceny. Przycisk jest w obrysie, bo głównym celem tej strony nadal jest koszyk.</p></aside>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq" style="max-width:760px">
+    <h2 id="faq-h">Pytania o Scrubs Flex</h2>
+    <aside class="ux-note"><b>FAQ przy produkcie</b><p>Pytania dotyczą tego modelu, a z FAQ też można otworzyć tabelę rozmiarów. Zwrot produktu z haftem to częsta wątpliwość przy personalizacji, więc ma osobne pytanie.</p></aside>
+    <details><summary>Jak dobrać rozmiar?</summary><div><p>Zmierz obwód klatki piersiowej, talii i bioder, a potem porównaj wymiary z tabelą rozmiarów. <button type="button" class="textbtn" data-open="size-guide" data-event="size_guide_open" data-location="pdp_faq">Otwórz tabelę</button></p></div></details>
+    <details><summary>Jak prać?</summary><div><p>[DO UZUPEŁNIENIA: zalecenia prania z metki]</p></div></details>
+    <details><summary>Co jeśli rozmiar nie pasuje?</summary><div><p>Masz 100 dni na zwrot nieużywanego produktu. [DO UZUPEŁNIENIA: czy możliwa wymiana i koszt odesłania]</p></div></details>
+    <details><summary>Czy mogę zwrócić produkt z haftem?</summary><div><p>[DO UZUPEŁNIENIA: zasady zwrotu produktów personalizowanych]</p></div></details>
+    <details><summary>Ile kosztuje dostawa?</summary><div><p>Darmowa dostawa w Polsce od 600 zł. [DO UZUPEŁNIENIA: koszt poniżej progu]</p></div></details>
+    <details><summary>Czy jest zniżka dla studentów?</summary><div><p>Tak, 15% stałej zniżki w programie studenckim po weryfikacji statusu w koncie.</p></div></details>
+  </div>
+</section>
+
+<section class="section bg-sand" id="uzupelnij" aria-labelledby="cr-h">
+  <div class="wrap">
+    <h2 id="cr-h">Dopełnij zestaw</h2>
+    <aside class="ux-note"><b>Produkty uzupełniające zamiast podobnych</b><p>Kamizelka, longsleeve, spodnie i obuwie podnoszą wartość koszyka w stronę progu darmowej dostawy 600 zł. Inne scrubsy tylko rozpraszałyby decyzję. Po wdrożeniu warto dodać tu pasek „do darmowej dostawy brakuje X zł”.</p></aside>
+    <div class="cross">
+      <article class="pcard">
+        <div class="pcard__img"><img src="brand/assets/products/cozy-vest-latte.png" width="1000" height="1500" loading="lazy" decoding="async" alt="Kamizelka Cozy Vest w kolorze Latte"></div>
+        <div class="pcard__body"><h3 class="pcard__name">Cozy Vest</h3><p class="pcard__meta">Na chłodną recepcję</p><p class="pcard__price">[DO UZUPEŁNIENIA]</p><a class="link" href="#" data-event="select_item" data-location="pdp_cross_cozy_vest">Zobacz</a></div>
+      </article>
+      <article class="pcard">
+        <div class="ph"><span><strong>Longsleeve</strong>[DO UZUPEŁNIENIA] packshot 2:3</span></div>
+        <div class="pcard__body"><h3 class="pcard__name">Longsleeve</h3><p class="pcard__meta">Pod scrubs na chłodne dni</p><p class="pcard__price">[DO UZUPEŁNIENIA]</p><a class="link" href="#" data-event="select_item" data-location="pdp_cross_longsleeve">Zobacz</a></div>
+      </article>
+      <article class="pcard">
+        <div class="ph"><span><strong>Spodnie</strong>[DO UZUPEŁNIENIA] packshot 2:3, ten sam kolor</span></div>
+        <div class="pcard__body"><h3 class="pcard__name">Spodnie do kompletu</h3><p class="pcard__meta">W tym samym kolorze</p><p class="pcard__price">[DO UZUPEŁNIENIA]</p><a class="link" href="#" data-event="select_item" data-location="pdp_cross_pants">Zobacz</a></div>
+      </article>
+      <article class="pcard">
+        <div class="ph"><span><strong>Obuwie</strong>[DO UZUPEŁNIENIA] packshot 2:3</span></div>
+        <div class="pcard__body"><h3 class="pcard__name">Obuwie</h3><p class="pcard__meta">Na cały dzień w gabinecie</p><p class="pcard__price">[DO UZUPEŁNIENIA]</p><a class="link" href="#" data-event="select_item" data-location="pdp_cross_shoes">Zobacz</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer" id="stopka">
+  <div class="wrap">
+    <p>MED&amp;BEAUTY, ul. 27 Grudnia 15A, 64-330 Opalenica · shop@medandbeauty.com · +48 61 678 12 49 (pon-pt 8-15)</p>
+    <p>[DO UZUPEŁNIENIA: linki do regulaminu, polityki prywatności i zwrotów]</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky-cta" aria-hidden="true">
+  <div class="sinfo"><b>Scrubs Flex</b><span id="sticky-sel">Rozmiar: nie wybrano</span></div>
+  <button type="button" class="btn" id="sticky-atc" tabindex="-1" data-event="add_to_cart" data-location="pdp_sticky">Do koszyka</button>
+</div>
+
+<dialog id="size-guide" aria-labelledby="sg-h">
+  <div class="dlg">
+    <div class="dlg__head"><h2 id="sg-h">Tabela rozmiarów</h2><button class="close" type="button" data-close aria-label="Zamknij">×</button></div>
+    <div style="overflow-x:auto">
+      <table class="medtable">
+        <thead><tr><th scope="col">Rozmiar</th><th scope="col">Klatka (cm)</th><th scope="col">Talia (cm)</th><th scope="col">Biodra (cm)</th></tr></thead>
+        <tbody>
+          <tr><td>XS</td><td>[DO UZUPEŁNIENIA]</td><td>[...]</td><td>[...]</td></tr>
+          <tr><td>S</td><td>[DO UZUPEŁNIENIA]</td><td>[...]</td><td>[...]</td></tr>
+          <tr><td>M</td><td>[DO UZUPEŁNIENIA]</td><td>[...]</td><td>[...]</td></tr>
+          <tr><td>L</td><td>[DO UZUPEŁNIENIA]</td><td>[...]</td><td>[...]</td></tr>
+          <tr><td>XL</td><td>[DO UZUPEŁNIENIA]</td><td>[...]</td><td>[...]</td></tr>
+          <tr><td>XXL</td><td>[DO UZUPEŁNIENIA]</td><td>[...]</td><td>[...]</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tip"><strong>Jak dobrać:</strong> mierz luźno, bez ściskania centymetra. Jeśli jesteś między rozmiarami, a przy zabiegach często pracujesz z rękami wyciągniętymi do przodu, wybierz większy. [DO UZUPEŁNIENIA: wskazówka producenta, np. jak wypada krój]. Nieużywany produkt możesz zwrócić w ciągu 100 dni.</p>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  /* galeria: kropki + synchronizacja ze swipe */
+  var t=document.getElementById('track'),d=document.getElementById('dots'),sl=t.children,b=[];
+  for(var i=0;i<sl.length;i++){(function(i){var x=document.createElement('button');x.type='button';x.setAttribute('aria-label','Zdjęcie '+(i+1));x.onclick=function(){sl[i].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'})};d.appendChild(x);b.push(x)})(i)}
+  function cur(){var k=Math.min(sl.length-1,Math.round(t.scrollLeft/(sl[0].offsetWidth+8)));b.forEach(function(x,j){x.setAttribute('aria-current',j===k)})}
+  t.addEventListener('scroll',function(){requestAnimationFrame(cur)},{passive:true});cur();
+
+  /* kolor */
+  var cn=document.getElementById('color-name');
+  document.querySelectorAll('input[name=color]').forEach(function(r){r.addEventListener('change',function(){cn.textContent=r.value;/* [DO UZUPEŁNIENIA] podmiana zdjęć galerii dla koloru */})});
+
+  /* rozmiar + walidacja */
+  var f=document.getElementById('buy-form'),sz=document.getElementById('sizes'),msg=document.getElementById('size-msg'),ss=document.getElementById('sticky-sel');
+  function size(){var c=f.querySelector('input[name=size]:checked');return c&&c.value}
+  f.querySelectorAll('input[name=size]').forEach(function(r){r.addEventListener('change',function(){sz.classList.remove('is-error');msg.classList.remove('is-on');ss.textContent='Rozmiar: '+r.value})});
+  f.addEventListener('submit',function(e){if(!size()){e.preventDefault();sz.classList.add('is-error');msg.classList.add('is-on');sz.scrollIntoView({behavior:'smooth',block:'center'});return}
+    /* [DO UZUPEŁNIENIA] integracja z koszykiem sklepu; tu dataLayer dla GTM */
+    e.preventDefault();(window.dataLayer=window.dataLayer||[]).push({event:'add_to_cart',item_name:'Scrubs Flex',item_variant:f.color.value,size:size()});});
+  document.getElementById('sticky-atc').onclick=function(){f.requestSubmit?f.requestSubmit():f.submit()};
+
+  /* modal tabeli rozmiarów */
+  var dlg=document.getElementById('size-guide');
+  document.querySelectorAll('[data-open=size-guide]').forEach(function(x){x.onclick=function(){dlg.showModal()}});
+  dlg.querySelector('[data-close]').onclick=function(){dlg.close()};
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+
+  /* sticky po przewinięciu poza główny przycisk */
+  var st=document.getElementById('sticky-cta'),atc=document.getElementById('atc');
+  if('IntersectionObserver'in window)new IntersectionObserver(function(e){var on=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;st.classList.toggle('is-on',on);st.setAttribute('aria-hidden',!on);document.getElementById('sticky-atc').tabIndex=on?0:-1}).observe(atc);
+})();
+</script>
+<button type="button" id="ux-toggle" aria-pressed="true" title="Ukryj notatki UX">UX<span class="sr-only"> notatki projektowe</span></button>
+<script>/* ux */(function(){var b=document.getElementById('ux-toggle'),on=!/[?&]ux=0/.test(location.search);function set(v){on=v;document.body.classList.toggle('ux-on',v);b.setAttribute('aria-pressed',v);b.title=v?'Ukryj notatki UX':'Pokaż notatki UX'}b.onclick=function(){set(!on)};set(on)})();</script>
+</body>
+</html>
